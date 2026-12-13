@@ -66,19 +66,10 @@ A document question-answering system that uses Retrieval-Augmented Generation to
 - LLM-powered question answering
 
 **Tech:** Python, Streamlit, LangChain, ChromaDB, Groq
-
 🔗 **[Live Demo](https://rag-pdf-app-v1.streamlit.app/)**
 
 ---
 
-## 🏆 Achievements
-
-- 🏛️ Joined IIT Bhubaneswar for M.Tech in Computer Science and Engineering
-- 🥇 NSS Top Volunteer Award
-- 🏅 Liver tumor segmentation project nominated for the ACM Kolkata Undergraduate Project Contest
-- 👨‍💻 Selected for a Software Engineer Trainee apprenticeship at CodeClouds
-
----
 
 ## 🎯 Currently Exploring
 
